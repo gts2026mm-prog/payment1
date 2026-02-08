@@ -1,0 +1,5 @@
+{
+  "name": "GTS Official Payment Portal",
+  "description": "A mobile-first payment portal for GTS (Go To Store), featuring Myanmar's popular payment methods with direct QR display and easy copy functionality.",
+  "requestFramePermissions": []
+}
